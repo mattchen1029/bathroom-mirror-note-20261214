@@ -1,10 +1,10 @@
 # bathroom-mirror-note-20261214
 
-![make.fun](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)
-![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/mattchen1029/bathroom-mirror-note-20261214/rank.svg)
-![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/mattchen1029/bathroom-mirror-note-20261214/reward.svg)
+[![make.fun · u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/mattchen1029/bathroom-mirror-note-20261214/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
+[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/mattchen1029/bathroom-mirror-note-20261214/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
 
-An entry for the [make.fun bounty "Funniest One-Line Note on a Bathroom Mirror"](https://make.fun/c/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31).
+An entry for the [make.fun bounty "Funniest One-Line Note on a Bathroom Mirror"](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31).
 
 ## The entry
 
